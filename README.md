@@ -4,7 +4,7 @@
 This project investigates the prediction of **Formula 1 Fastest Race Lap Speed (`fastestLapSpeed`, km/h)**—a continuous numerical measure of race pace—across the modern Pirelli/DRS/Pit-Stop era (**2011–2026**, with 2006–2010 used strictly as a warm-up history window) using relational World Championship data.
 
 ## Dataset
-- **Source:** Formula 1 World Championship (1950–2024) Relational Dataset (Ergast Motor Racing Data / Kaggle).
+- **Source:** Formula 1 World Championship (1950–2026) Relational Dataset (Ergast Motor Racing Data / Kaggle).
 - **Location:** `./data/` (14 relational CSV tables, including `results.csv`, `races.csv`, `qualifying.csv`, `pit_stops.csv`, `circuits.csv`, `drivers.csv`, `constructors.csv`, `driver_standings.csv`, `constructor_standings.csv`, and `status.csv`).
 - **Study Scope:** 2011–2024 seasons (**5,722** valid driver-race observations across **288 Grands Prix**, **74 drivers**, **22 constructors**, and **35 circuits** after removing 258 entries lacking a recorded fastest lap speed due to Lap-1 retirements or DNS).
 
