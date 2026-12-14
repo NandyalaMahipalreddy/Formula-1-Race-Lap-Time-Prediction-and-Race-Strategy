@@ -1,7 +1,7 @@
 # Formula 1 Race Pace Prediction — Supervised Machine Learning Regression Project
 
 ## Project Overview
-This project investigates the prediction of **Formula 1 Fastest Race Lap Speed (`fastestLapSpeed`, km/h)**—a continuous numerical measure of race pace—across the modern Pirelli/DRS/Pit-Stop era (**2011–2024**, with 2006–2010 used strictly as a warm-up history window) using relational World Championship data.
+This project investigates the prediction of **Formula 1 Fastest Race Lap Speed (`fastestLapSpeed`, km/h)**—a continuous numerical measure of race pace—across the modern Pirelli/DRS/Pit-Stop era (**2011–2026**, with 2006–2010 used strictly as a warm-up history window) using relational World Championship data.
 
 ## Dataset
 - **Source:** Formula 1 World Championship (1950–2024) Relational Dataset (Ergast Motor Racing Data / Kaggle).
